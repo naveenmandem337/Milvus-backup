@@ -11,6 +11,9 @@ on:
         options:
           - backup
           - restore
+          - plan
+          - apply
+          - destroy
 
       backup_name:
         description: "Backup name (required for restore)"
